@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\s110409\\source\\repos\\U6 Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|C:\\Users\\s110409\\source\\repos\\U6 Project\\u6 project\\dime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|solutionrelative:u6 project\\dime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|C:\\Users\\s110409\\source\\repos\\U6 Project\\u6 project\\nickel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|solutionrelative:u6 project\\nickel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|C:\\Users\\s110409\\source\\repos\\U6 Project\\u6 project\\penny.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|solutionrelative:u6 project\\penny.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|C:\\Users\\s110409\\source\\repos\\U6 Project\\u6 project\\coinjar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|solutionrelative:u6 project\\coinjar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|c:\\users\\s110409\\source\\repos\\u6 project\\u6 project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|solutionrelative:u6 project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|C:\\Users\\s110409\\source\\repos\\U6 Project\\u6 project\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|solutionrelative:u6 project\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|C:\\Users\\s110409\\source\\repos\\U6 Project\\u6 project\\quarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7701C95F-1F73-48C8-A940-C9553BBEA81F}|U6 Project\\U6 Project.csproj|solutionrelative:u6 project\\quarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Coin.cs",
+              "DocumentMoniker": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Coin.cs",
+              "RelativeDocumentMoniker": "U6 Project\\Coin.cs",
+              "ToolTip": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Coin.cs",
+              "RelativeToolTip": "U6 Project\\Coin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:50:44.345Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Program.cs",
+              "RelativeDocumentMoniker": "U6 Project\\Program.cs",
+              "ToolTip": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Program.cs",
+              "RelativeToolTip": "U6 Project\\Program.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAIwJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:49:10.128Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CoinJar.cs",
+              "DocumentMoniker": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\CoinJar.cs",
+              "RelativeDocumentMoniker": "U6 Project\\CoinJar.cs",
+              "ToolTip": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\CoinJar.cs",
+              "RelativeToolTip": "U6 Project\\CoinJar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:19:10.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Penny.cs",
+              "DocumentMoniker": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Penny.cs",
+              "RelativeDocumentMoniker": "U6 Project\\Penny.cs",
+              "ToolTip": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Penny.cs",
+              "RelativeToolTip": "U6 Project\\Penny.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:01:04.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Nickel.cs",
+              "DocumentMoniker": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Nickel.cs",
+              "RelativeDocumentMoniker": "U6 Project\\Nickel.cs",
+              "ToolTip": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Nickel.cs",
+              "RelativeToolTip": "U6 Project\\Nickel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:01:34.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dime.cs",
+              "DocumentMoniker": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Dime.cs",
+              "RelativeDocumentMoniker": "U6 Project\\Dime.cs",
+              "ToolTip": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Dime.cs",
+              "RelativeToolTip": "U6 Project\\Dime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:01:57.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Quarter.cs",
+              "DocumentMoniker": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Quarter.cs",
+              "RelativeDocumentMoniker": "U6 Project\\Quarter.cs",
+              "ToolTip": "C:\\Users\\s110409\\source\\repos\\U6 Project\\U6 Project\\Quarter.cs",
+              "RelativeToolTip": "U6 Project\\Quarter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:02:14.051Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
